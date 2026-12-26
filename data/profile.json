@@ -11,6 +11,11 @@
       "title": "Mi primer despliegue",
       "description": "Este portafolio, desplegado por mí en mi propio servidor en AWS.",
       "url": "https://github.com/marcesolh/portfolio-app"
+    },
+    {
+      "title": "Mi segundo despliegue",
+      "description": "Otro despliegue en AWS.",
+      "url": "https://github.com/marcesolh/portfolio-app"
     }
   ]
 }
