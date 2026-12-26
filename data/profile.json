@@ -1,16 +1,16 @@
 {
-  "name": "Ana Gómez",
-  "role": "Desarrolladora backend",
-  "location": "Medellín, Colombia",
+  "name": "Marcela Soledad Huaiquil Iturra",
+  "role": "Consultor DevOps",
+  "location": "Los Angeles, Chile",
   "about": "Construyo APIs y ahora también las pongo en internet.",
   "stack": ["JavaScript", "Python", "SQL", "Docker"],
-  "github": "https://github.com/anagomez",
-  "linkedin": "https://linkedin.com/in/anagomez",
+  "github": "https://github.com/marcesolh",
+  "linkedin": "https://www.linkedin.com/in/marcela-soledad-huaiquil-iturra-4b52a299/",
   "projects": [
     {
       "title": "Mi primer despliegue",
       "description": "Este portafolio, desplegado por mí en mi propio servidor en AWS.",
-      "url": "https://github.com/anagomez/portfolio-app"
+      "url": "https://github.com/marcesolh/portfolio-app"
     }
   ]
 }
